@@ -1,0 +1,1 @@
+{"dateModified":1484944453,"fileData":"/**\n * @Author ITsMagic\n*/\npublic interface IWaterRBFloater{ \n   public SpatialObject getObject();\n}\n","fileSizeBytes":101}

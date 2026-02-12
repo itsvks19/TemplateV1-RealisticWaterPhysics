@@ -1,0 +1,1 @@
+{"dateModified":1484944453,"fileData":"/**\n * @Author ITsMagic\n*/\npublic interface IWaterPhysics{\n    public SpatialObject getObject();\n    public boolean isInside(Vector3 pos);\n    public float getForce(Vector3 pos);\n    public float getHeight(Vector3 pos);\n    public Vector3 getNormal(Vector3 pos);\n}\n","fileSizeBytes":265}

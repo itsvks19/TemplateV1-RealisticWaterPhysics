@@ -1,0 +1,6 @@
+/** //[I-S]LN=0;[I-E]
+ * @Author ITsMagic //[I-S]LN=1;[I-E]
+*/ //[I-S]LN=2;[I-E]
+interface IWaterRBFloater{ //[I-S]LN=3;[I-E]
+   public SpatialObject getObject(); //[I-S]LN=4;[I-E]
+} //[I-S]LN=5;[I-E]
